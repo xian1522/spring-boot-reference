@@ -9,6 +9,14 @@ spring:
       production:
         - prodDb
         - prodMq
+        -
+logging:
+  file:
+    name: logs/demo.log
+  pattern:
+    level: "user:%X{user:-NA} %5p"
+  group:
+    web: org.springframework.web,org.springframework.boot.web
 
 app:
   name: myapp
